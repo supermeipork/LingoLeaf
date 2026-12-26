@@ -1,4 +1,4 @@
-[![语芽 LingoLeaf · 读中文，顺便学 English](docs/share.jpg)](https://supermeipork.github.io/LingoLeaf/)
+[![语芽 LingoLeaf · 读中文，顺便学 English](https://supermeipork.github.io/LingoLeaf/share.jpg)](https://supermeipork.github.io/LingoLeaf/)
 
 <div align="center">
 
@@ -14,7 +14,7 @@
 
 语芽是一款给中文读者的 Chrome 扩展。读新闻、博客或长文时，它把符合你英语水平的部分词语换成英文，保留句子里熟悉的中文。鼠标经过时不会弹窗。
 
-[![在同一篇文章中切换等级，点击 seagull 查看中文](media/levels.webp)](https://supermeipork.github.io/LingoLeaf/#try)
+[![在同一篇文章中切换等级，点击 seagull 查看中文](https://supermeipork.github.io/LingoLeaf/media/levels.webp)](https://supermeipork.github.io/LingoLeaf/#try)
 
 ## 安装
 
@@ -36,7 +36,7 @@
 - **每周增加英文**　默认关闭。开启后每过 7 天提高 5 个百分点，最高 100%。手动调节比例或等级会重新计时。关闭时保留当前比例。
 - **随时还原**　工具栏总开关可暂停全部页面。「当前网站」只影响当前主机名。
 
-[查看工具栏弹窗](media/popup.png) · [查看试读页和词卡](media/reader.jpg) · [反馈问题](https://github.com/supermeipork/LingoLeaf/issues)
+[查看工具栏弹窗](https://supermeipork.github.io/LingoLeaf/media/popup.png) · [查看试读页和词卡](https://supermeipork.github.io/LingoLeaf/media/reader.jpg) · [反馈问题](https://github.com/supermeipork/LingoLeaf/issues)
 
 ## 哪些内容会被替换
 

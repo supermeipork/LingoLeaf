@@ -6,7 +6,7 @@ import { launch } from '../tests/launch.mjs'
 
 const {context,base} = await launch()
 try {
-  await mkdir('media',{recursive:true})
+  await mkdir('docs/media',{recursive:true})
   const site=await context.newPage()
   await site.setViewportSize({width:1280,height:640})
   await site.goto(pathToFileURL(resolve('docs/index.html')).href)
@@ -47,10 +47,10 @@ try {
   await page.mouse.click(...coords)
   await page.waitForSelector('lingoleaf-card')
   await snap(3)
-  await page.screenshot({path:'media/reader.jpg',type:'jpeg',quality:95})
+  await page.screenshot({path:'docs/media/reader.jpg',type:'jpeg',quality:95})
   await page.keyboard.press('Escape')
   await page.click('.levels button:nth-child(5)')
   await snap(4)
-  await copyFile('tests/artifacts/popup.png','media/popup.png')
-  execFileSync('ffmpeg',['-y','-loglevel','error','-framerate','1/2','-start_number','1','-i','tests/artifacts/step%d.png','-vf','scale=1040:-2:flags=lanczos','-loop','0','-c:v','libwebp_anim','-quality','87','-compression_level','5','media/levels.webp'])
+  await copyFile('tests/artifacts/popup.png','docs/media/popup.png')
+  execFileSync('ffmpeg',['-y','-loglevel','error','-framerate','1/2','-start_number','1','-i','tests/artifacts/step%d.png','-vf','scale=1040:-2:flags=lanczos','-loop','0','-c:v','libwebp_anim','-quality','87','-compression_level','5','docs/media/levels.webp'])
 } finally { await context.close() }

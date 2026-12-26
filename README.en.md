@@ -1,4 +1,4 @@
-[![LingoLeaf — learn English as you read Chinese](docs/share.jpg)](https://supermeipork.github.io/LingoLeaf/)
+[![LingoLeaf — learn English as you read Chinese](https://supermeipork.github.io/LingoLeaf/share.jpg)](https://supermeipork.github.io/LingoLeaf/)
 
 # LingoLeaf · 语芽
 
@@ -6,7 +6,7 @@
 
 A Chrome extension for Chinese readers learning English. It replaces selected words in Chinese articles with English while keeping the surrounding Chinese sentence intact. Choose a level from A1 to C2 and a density from 5% to 100% of matching terms.
 
-[![An article with a click-to-reveal word card](media/reader.jpg)](https://supermeipork.github.io/LingoLeaf/#try)
+[![An article with a click-to-reveal word card](https://supermeipork.github.io/LingoLeaf/media/reader.jpg)](https://supermeipork.github.io/LingoLeaf/#try)
 
 1. Download the release ZIP and extract it to a permanent directory.
 2. Open `chrome://extensions/` in desktop Chrome and enable Developer mode.
