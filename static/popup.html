@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>语芽 · LingoLeaf</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <header><h1 class="logo"><img src="logo.svg" alt="">语芽 <span>LingoLeaf</span></h1>
+    <label class="toggle"><span id="enabled-label">已开启</span><input type="checkbox" role="switch" id="enabled" aria-label="启用语芽"></label>
+  </header>
+  <main>
+    <section id="summary" aria-live="polite">
+      <div id="status">沉浸阅读</div>
+      <div id="amount"><strong id="number">0</strong><span id="unit">处</span></div>
+      <div id="tip">点击英文，查看中文原文</div>
+    </section>
+    <section id="controls"></section>
+    <label class="row site"><span data-icon="globe"></span><span class="row-main">当前网站<small id="domain"></small></span>
+      <input id="site" type="checkbox" role="switch" aria-label="在当前网站启用" disabled>
+    </label>
+  </main>
+  <footer><a href="read.html" target="_blank" rel="noopener"><span data-icon="book"></span>试读一篇短文<span data-icon="arrow"></span></a></footer>
+</body>
+</html>

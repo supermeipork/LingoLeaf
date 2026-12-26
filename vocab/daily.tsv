@@ -1,0 +1,1471 @@
+A1	时间	time
+A1	今天	today
+A1	明天	tomorrow
+A1	昨天	yesterday
+A1	现在	now
+A1	早晨	morning
+A1	早上	morning
+A1	上午	morning
+A1	中午	noon
+A1	下午	afternoon
+A1	晚上	evening
+A1	早饭	breakfast
+A1	早安	good morning
+A1	晚安	good night
+A1	每天	every day
+A1	天天	every day
+A1	每周	every week
+A1	每年	every year
+A1	月份	month
+A1	星期	week
+A1	周末	weekend
+A1	今年	this year
+A1	去年	last year
+A1	明年	next year
+A1	生日	birthday
+A1	小时	hour
+A1	分钟	minute
+A1	一月	January
+A1	二月	February
+A1	三月	March
+A1	四月	April
+A1	五月	May
+A1	六月	June
+A1	七月	July
+A1	八月	August
+A1	九月	September
+A1	十月	October
+A1	十一月	November
+A1	十二月	December
+A1	星期一	Monday
+A1	星期二	Tuesday
+A1	星期三	Wednesday
+A1	星期四	Thursday
+A1	星期五	Friday
+A1	星期六	Saturday
+A1	星期日	Sunday
+A1	星期天	Sunday
+A1	周一	Monday
+A1	周二	Tuesday
+A1	周三	Wednesday
+A1	周四	Thursday
+A1	周五	Friday
+A1	周六	Saturday
+A1	周日	Sunday
+A1	春天	spring
+A1	夏天	summer
+A1	秋天	autumn
+A1	冬天	winter
+A1	季节	season
+A1	早起	get up early
+A1	迟到	be late
+A1	以前	before
+A1	经常	often
+A1	有时候	sometimes
+A1	有时	sometimes
+A1	总是	always
+A1	通常	usually
+A1	每次	every time
+A1	一起	together
+A1	生活	life
+A1	世界	world
+A1	人们	people
+A1	朋友	friend
+A1	好朋友	good friend
+A1	家庭	family
+A1	家人	family
+A1	父母	parents
+A1	爸爸	dad
+A1	妈妈	mom
+A1	父亲	father
+A1	母亲	mother
+A1	爸妈	mom and dad
+A1	儿子	son
+A1	女儿	daughter
+A1	兄弟	brothers
+A1	姐妹	sisters
+A1	哥哥	older brother
+A1	弟弟	younger brother
+A1	姐姐	older sister
+A1	妹妹	younger sister
+A1	孩子	child
+A1	孩子们	children
+A1	小孩	child
+A1	男孩	boy
+A1	女孩	girl
+A1	婴儿	baby
+A1	宝宝	baby
+A1	爷爷	grandpa
+A1	奶奶	grandma
+A1	外公	grandpa
+A1	外婆	grandma
+A1	叔叔	uncle
+A1	阿姨	aunt
+A1	丈夫	husband
+A1	妻子	wife
+A1	老公	husband
+A1	老婆	wife
+A1	男朋友	boyfriend
+A1	女朋友	girlfriend
+A1	男人	man
+A1	女人	woman
+A1	男士	man
+A1	女士	lady
+A1	小朋友	child
+A1	名字	name
+A1	姓名	name
+A1	你好	hello
+A1	再见	goodbye
+A1	谢谢	thank you
+A1	再次	again
+A1	对不起	sorry
+A1	没关系	that's OK
+A1	欢迎	welcome
+A1	城市	city
+A1	国家	country
+A1	地方	place
+A1	家乡	hometown
+A1	农场	farm
+A1	花园	garden
+A1	公园	park
+A1	街道	street
+A1	广场	square
+A1	站台	platform
+A1	车站	station
+A1	火车站	train station
+A1	地铁站	subway station
+A1	公交车站	bus stop
+A1	机场	airport
+A1	酒店	hotel
+A1	宾馆	hotel
+A1	旅馆	hotel
+A1	房子	house
+A1	房间	room
+A1	公寓	apartment
+A1	家里	at home
+A1	厨房	kitchen
+A1	卧室	bedroom
+A1	客厅	living room
+A1	浴室	bathroom
+A1	卫生间	restroom
+A1	厕所	toilet
+A1	商店	shop
+A1	店铺	shop
+A1	超市	supermarket
+A1	餐厅	restaurant
+A1	饭店	restaurant
+A1	咖啡馆	cafe
+A1	咖啡店	coffee shop
+A1	书店	bookstore
+A1	医院	hospital
+A1	银行	bank
+A1	图书馆	library
+A1	电影院	cinema
+A1	博物馆	museum
+A1	学校	school
+A1	体育馆	gym
+A1	动物园	zoo
+A1	游泳池	swimming pool
+A1	里面	inside
+A1	外面	outside
+A1	左边	left side
+A1	右边	right side
+A1	旁边	beside
+A1	中间	middle
+A1	附近	nearby
+A1	旅行	travel
+A1	旅游	travel
+A1	旅程	journey
+A1	假期	vacation
+A1	假日	holiday
+A1	周末旅行	weekend trip
+A1	自行车	bicycle
+A1	汽车	car
+A1	小汽车	car
+A1	公交车	bus
+A1	公共汽车	bus
+A1	巴士	bus
+A1	地铁	subway
+A1	出租车	taxi
+A1	火车	train
+A1	飞机	plane
+A1	船票	boat ticket
+A1	机票	plane ticket
+A1	车票	ticket
+A1	门票	ticket
+A1	地图	map
+A1	照片	photo
+A1	相机	camera
+A1	背包	backpack
+A1	行李	luggage
+A1	开车	drive
+A1	走路	walk
+A1	步行	walk
+A1	骑车	ride a bike
+A1	出发	leave
+A1	到达	arrive
+A1	回家	go home
+A1	桌子	table
+A1	椅子	chair
+A1	沙发	sofa
+A1	地板	floor
+A1	窗户	window
+A1	房门	door
+A1	钥匙	key
+A1	门口	doorway
+A1	盒子	box
+A1	箱子	box
+A1	袋子	bag
+A1	手表	watch
+A1	时钟	clock
+A1	闹钟	alarm clock
+A1	书包	schoolbag
+A1	杯子	cup
+A1	瓶子	bottle
+A1	盘子	plate
+A1	勺子	spoon
+A1	刀子	knife
+A1	叉子	fork
+A1	冰箱	fridge
+A1	电视	TV
+A1	电视机	TV
+A1	电话	phone
+A1	手机	phone
+A1	电脑	computer
+A1	照相机	camera
+A1	钱包	wallet
+A1	雨伞	umbrella
+A1	眼镜	glasses
+A1	礼物	gift
+A1	玩具	toy
+A1	衣服	clothes
+A1	衬衫	shirt
+A1	裙子	skirt
+A1	裤子	pants
+A1	短裤	shorts
+A1	牛仔裤	jeans
+A1	毛衣	sweater
+A1	大衣	coat
+A1	外套	jacket
+A1	帽子	hat
+A1	鞋子	shoes
+A1	运动鞋	sneakers
+A1	袜子	socks
+A1	食物	food
+A1	早餐	breakfast
+A1	午餐	lunch
+A1	午饭	lunch
+A1	晚餐	dinner
+A1	晚饭	dinner
+A1	一日三餐	three meals a day
+A1	面包	bread
+A1	米饭	rice
+A1	大米	rice
+A1	面条	noodles
+A1	鸡蛋	egg
+A1	牛奶	milk
+A1	酸奶	yogurt
+A1	奶酪	cheese
+A1	黄油	butter
+A1	蛋糕	cake
+A1	冰淇淋	ice cream
+A1	巧克力	chocolate
+A1	饼干	cookie
+A1	糖果	candy
+A1	沙拉	salad
+A1	三明治	sandwich
+A1	汉堡包	hamburger
+A1	比萨饼	pizza
+A1	披萨	pizza
+A1	薯条	fries
+A1	牛肉	beef
+A1	鸡肉	chicken
+A1	猪肉	pork
+A1	羊肉	lamb
+A1	鱼肉	fish
+A1	蔬菜	vegetables
+A1	土豆	potato
+A1	马铃薯	potato
+A1	番茄	tomato
+A1	西红柿	tomato
+A1	胡萝卜	carrot
+A1	洋葱	onion
+A1	水果	fruit
+A1	苹果	apple
+A1	香蕉	banana
+A1	橙子	orange
+A1	梨子	pear
+A1	葡萄	grapes
+A1	草莓	strawberry
+A1	西瓜	watermelon
+A1	柠檬	lemon
+A1	饮料	drink
+A1	果汁	juice
+A1	橙汁	orange juice
+A1	咖啡	coffee
+A1	啤酒	beer
+A1	葡萄酒	wine
+A1	菜单	menu
+A1	好吃	delicious
+A1	美味	delicious
+A1	天气	weather
+A1	阳光	sunshine
+A1	太阳	sun
+A1	月亮	moon
+A1	星星	stars
+A1	天空	sky
+A1	空气	air
+A1	雨天	rainy day
+A1	晴天	sunny day
+A1	阴天	cloudy day
+A1	下雨	rain
+A1	下雪	snow
+A1	暖和	warm
+A1	温暖	warm
+A1	凉快	cool
+A1	寒冷	cold
+A1	海洋	ocean
+A1	大海	sea
+A1	海边	seaside
+A1	沙滩	beach
+A1	海滩	beach
+A1	大山	mountains
+A1	高山	mountains
+A1	森林	forest
+A1	动物	animal
+A1	小猫	kitten
+A1	小狗	puppy
+A1	兔子	rabbit
+A1	小鸟	bird
+A1	小鱼	little fish
+A1	大象	elephant
+A1	老虎	tiger
+A1	狮子	lion
+A1	猴子	monkey
+A1	熊猫	panda
+A1	大熊猫	giant panda
+A1	鸭子	duck
+A1	花朵	flower
+A1	鲜花	flowers
+A1	树木	trees
+A1	树叶	leaves
+A1	草地	grass
+A1	颜色	color
+A1	彩色	colorful
+A1	红色	red
+A1	黄色	yellow
+A1	蓝色	blue
+A1	绿色	green
+A1	白色	white
+A1	黑色	black
+A1	灰色	gray
+A1	粉色	pink
+A1	粉红色	pink
+A1	橙色	orange
+A1	紫色	purple
+A1	棕色	brown
+A1	身体	body
+A1	头发	hair
+A1	眼睛	eyes
+A1	鼻子	nose
+A1	耳朵	ears
+A1	嘴巴	mouth
+A1	牙齿	teeth
+A1	手指	finger
+A1	胳膊	arm
+A1	肚子	belly
+A1	生病	get sick
+A1	感冒	cold
+A1	音乐	music
+A1	歌曲	song
+A1	电影	movie
+A1	故事	story
+A1	笑话	joke
+A1	爱好	hobby
+A1	游戏	game
+A1	派对	party
+A1	聚会	party
+A1	节日	festival
+A1	圣诞节	Christmas
+A1	新年	New Year
+A1	足球	soccer
+A1	篮球	basketball
+A1	网球	tennis
+A1	比赛	match
+A1	钢琴	piano
+A1	吉他	guitar
+A1	球队	team
+A1	唱歌	sing
+A1	跳舞	dance
+A1	画画	draw
+A1	游泳	swim
+A1	跑步	run
+A1	喜欢	like
+A1	喜爱	love
+A1	想念	miss
+A1	讨厌	hate
+A1	开心	happy
+A1	快乐	happy
+A1	高兴	happy
+A1	伤心	sad
+A1	难过	sad
+A1	害怕	afraid
+A1	生气	angry
+A1	累了	tired
+A1	有趣	interesting
+A1	无聊	boring
+A1	漂亮	pretty
+A1	美丽	beautiful
+A1	可爱	cute
+A1	年轻	young
+A1	友好	friendly
+A1	便宜	cheap
+A1	干净	clean
+A1	安静	quiet
+A1	繁忙	busy
+A1	忙碌	busy
+A1	容易	easy
+A1	简单	simple
+A1	困难	difficult
+A1	特别	especially
+A1	重要	important
+A1	最喜欢的	favorite
+A1	起床	get up
+A1	醒来	wake up
+A1	睡觉	sleep
+A1	吃饭	eat
+A1	做饭	cook
+A1	喝水	drink water
+A1	出门	go out
+A1	出去	go out
+A1	进来	come in
+A1	回来	come back
+A1	回去	go back
+A1	坐下	sit down
+A1	站起来	stand up
+A1	见面	meet
+A1	聊天	chat
+A1	说话	speak
+A1	说英语	speak English
+A1	等待	wait
+A1	帮助	help
+A1	知道	know
+A1	记得	remember
+A1	忘记	forget
+A1	想要	want
+A1	需要	need
+A1	开始	start
+A1	结束	end
+A1	打电话	make a call
+A1	上班	go to work
+A2	今天早上	this morning
+A2	今天下午	this afternoon
+A2	今天晚上	tonight
+A2	今晚	tonight
+A2	今早	this morning
+A2	昨晚	last night
+A2	明早	tomorrow morning
+A2	明晚	tomorrow night
+A2	前天	the day before yesterday
+A2	近来	lately
+A2	最近	recently
+A2	日期	date
+A2	每月	every month
+A2	每晚	every night
+A2	白天	daytime
+A2	夜晚	night
+A2	夜里	at night
+A2	午夜	midnight
+A2	午夜时分	around midnight
+A2	半小时	half an hour
+A2	时刻	moment
+A2	刚才	just now
+A2	这周	this week
+A2	上周	last week
+A2	下周	next week
+A2	这个月	this month
+A2	上个月	last month
+A2	下个月	next month
+A2	有空	have time
+A2	准时	on time
+A2	提前	in advance
+A2	日常	daily
+A2	永远	forever
+A2	一生	lifetime
+A2	小时候	as a child
+A2	偶尔	sometimes
+A2	立刻	immediately
+A2	已经	already
+A2	终于	finally
+A2	年轻人	young people
+A2	成年人	adult
+A2	儿童	children
+A2	老人	elderly person
+A2	老年人	older people
+A2	青少年	teenagers
+A2	邻居	neighbor
+A2	亲戚	relative
+A2	孙子	grandson
+A2	孙女	granddaughter
+A2	祖父	grandfather
+A2	祖母	grandmother
+A2	外祖父	grandfather
+A2	外祖母	grandmother
+A2	祖父母	grandparents
+A2	表哥	older cousin
+A2	表姐	older cousin
+A2	表弟	younger cousin
+A2	表妹	younger cousin
+A2	亲人	loved ones
+A2	夫妻	married couple
+A2	同事	colleague
+A2	客人	guest
+A2	乘客	passenger
+A2	游客	tourist
+A2	司机	driver
+A2	导游	tour guide
+A2	厨师	cook
+A2	服务员	waiter
+A2	运动员	athlete
+A2	歌手	singer
+A2	画家	painter
+A2	舞者	dancer
+A2	艺术家	artist
+A2	队员	team member
+A2	农民	farmer
+A2	房东	landlord
+A2	警察	police officer
+A2	医生	doctor
+A2	护士	nurse
+A2	病人	patient
+A2	音乐家	musician
+A2	记者	reporter
+A2	宠物	pet
+A2	城镇	town
+A2	小镇	small town
+A2	村庄	village
+A2	农村	countryside
+A2	乡村	countryside
+A2	村子	village
+A2	首都	capital city
+A2	市中心	city center
+A2	大街	street
+A2	马路	road
+A2	公路	road
+A2	小路	path
+A2	路口	intersection
+A2	桥梁	bridge
+A2	大桥	bridge
+A2	超级市场	supermarket
+A2	购物中心	shopping mall
+A2	商场	mall
+A2	药店	pharmacy
+A2	面包店	bakery
+A2	服装店	clothing store
+A2	便利店	convenience store
+A2	菜市场	food market
+A2	邮局	post office
+A2	警察局	police station
+A2	体育场	stadium
+A2	游乐园	amusement park
+A2	剧院	theater
+A2	美术馆	art gallery
+A2	教堂	church
+A2	城堡	castle
+A2	大楼	building
+A2	办公室	office
+A2	电梯	elevator
+A2	楼梯	stairs
+A2	楼上	upstairs
+A2	楼下	downstairs
+A2	地下室	basement
+A2	车库	garage
+A2	屋顶	roof
+A2	围墙	wall
+A2	阳台	balcony
+A2	院子	yard
+A2	红绿灯	traffic light
+A2	停车场	parking lot
+A2	加油站	gas station
+A2	酒吧	bar
+A2	高铁	high-speed train
+A2	列车	train
+A2	摩托车	motorcycle
+A2	电动车	electric vehicle
+A2	卡车	truck
+A2	校车	school bus
+A2	客车	bus
+A2	航班	flight
+A2	直升机	helicopter
+A2	轮船	ship
+A2	公交	public transport
+A2	交通	traffic
+A2	车辆	vehicles
+A2	车轮	wheel
+A2	座位	seat
+A2	车窗	car window
+A2	护照	passport
+A2	签证	visa
+A2	车费	fare
+A2	旅途	journey
+A2	行李箱	suitcase
+A2	目的地	destination
+A2	景点	attraction
+A2	参观	visit
+A2	出国	go abroad
+A2	度假	go on vacation
+A2	拍照	take photos
+A2	迷路	get lost
+A2	上车	get on
+A2	下车	get off
+A2	散步	take a walk
+A2	购物	shopping
+A2	家具	furniture
+A2	床单	bed sheet
+A2	枕头	pillow
+A2	毛毯	blanket
+A2	被子	quilt
+A2	窗帘	curtains
+A2	柜子	cabinet
+A2	衣柜	wardrobe
+A2	抽屉	drawer
+A2	镜子	mirror
+A2	地毯	carpet
+A2	浴缸	bathtub
+A2	淋浴	shower
+A2	天花板	ceiling
+A2	墙壁	wall
+A2	台灯	desk lamp
+A2	电灯	light
+A2	灯光	light
+A2	空调	air conditioning
+A2	风扇	fan
+A2	暖气	heating
+A2	洗衣机	washing machine
+A2	烤箱	oven
+A2	微波炉	microwave
+A2	洗碗机	dishwasher
+A2	水壶	kettle
+A2	水杯	drinking cup
+A2	毛巾	towel
+A2	肥皂	soap
+A2	牙刷	toothbrush
+A2	牙膏	toothpaste
+A2	洗发水	shampoo
+A2	纸巾	tissue
+A2	垃圾桶	trash can
+A2	垃圾	trash
+A2	筷子	chopsticks
+A2	纸袋	paper bag
+A2	购物袋	shopping bag
+A2	塑料袋	plastic bag
+A2	信封	envelope
+A2	电池	battery
+A2	蜡烛	candle
+A2	火柴	matches
+A2	剪刀	scissors
+A2	皮包	leather bag
+A2	手提包	handbag
+A2	太阳镜	sunglasses
+A2	墨镜	sunglasses
+A2	戒指	ring
+A2	项链	necklace
+A2	制服	uniform
+A2	西装	suit
+A2	连衣裙	dress
+A2	短裙	skirt
+A2	长裤	trousers
+A2	睡衣	pajamas
+A2	夹克	jacket
+A2	围巾	scarf
+A2	手套	gloves
+A2	靴子	boots
+A2	拖鞋	slippers
+A2	口袋	pocket
+A2	尺码	size
+A2	零食	snack
+A2	甜点	dessert
+A2	点心	snack
+A2	食品	food
+A2	小吃	snack
+A2	快餐	fast food
+A2	中餐	Chinese food
+A2	西餐	Western food
+A2	外卖	takeout
+A2	饺子	dumplings
+A2	包子	steamed bun
+A2	馒头	steamed bread
+A2	米粉	rice noodles
+A2	豆腐	tofu
+A2	豆浆	soy milk
+A2	火锅	hot pot
+A2	寿司	sushi
+A2	炒饭	fried rice
+A2	面粉	flour
+A2	黄瓜	cucumber
+A2	茄子	eggplant
+A2	白菜	Chinese cabbage
+A2	蘑菇	mushroom
+A2	玉米	corn
+A2	大蒜	garlic
+A2	辣椒	chili pepper
+A2	南瓜	pumpkin
+A2	菠菜	spinach
+A2	西兰花	broccoli
+A2	花生	peanuts
+A2	红薯	sweet potato
+A2	生菜	lettuce
+A2	蓝莓	blueberry
+A2	桃子	peach
+A2	橘子	mandarin
+A2	菠萝	pineapple
+A2	芒果	mango
+A2	樱桃	cherry
+A2	椰子	coconut
+A2	牛排	steak
+A2	香肠	sausage
+A2	火腿	ham
+A2	烤鸡	roast chicken
+A2	海鲜	seafood
+A2	螃蟹	crab
+A2	蜂蜜	honey
+A2	白糖	sugar
+A2	奶油	cream
+A2	食盐	salt
+A2	食用油	cooking oil
+A2	果酱	jam
+A2	薯片	potato chips
+A2	矿泉水	mineral water
+A2	热水	hot water
+A2	冷水	cold water
+A2	饮用水	drinking water
+A2	红茶	black tea
+A2	绿茶	green tea
+A2	奶茶	milk tea
+A2	汽水	soda
+A2	红酒	red wine
+A2	新鲜	fresh
+A2	健康	health
+A2	天气预报	weather forecast
+A2	气温	temperature
+A2	温度	temperature
+A2	季节性	seasonal
+A2	春季	spring
+A2	夏季	summer
+A2	秋季	autumn
+A2	冬季	winter
+A2	炎热	hot
+A2	凉爽	cool
+A2	干燥	dry
+A2	潮湿	damp
+A2	多云	cloudy
+A2	大雨	heavy rain
+A2	小雨	light rain
+A2	暴雨	heavy rain
+A2	暴风雨	storm
+A2	大雪	heavy snow
+A2	雪花	snowflake
+A2	彩虹	rainbow
+A2	白云	white clouds
+A2	云朵	clouds
+A2	雷声	thunder
+A2	闪电	lightning
+A2	日出	sunrise
+A2	日落	sunset
+A2	月光	moonlight
+A2	星光	starlight
+A2	黑暗	darkness
+A2	明亮	bright
+A2	影子	shadow
+A2	河流	river
+A2	小河	stream
+A2	湖泊	lake
+A2	山顶	mountaintop
+A2	山峰	peak
+A2	山谷	valley
+A2	山坡	hillside
+A2	山区	mountainous area
+A2	岛屿	island
+A2	小岛	small island
+A2	沙漠	desert
+A2	草原	grassland
+A2	树林	woods
+A2	田野	fields
+A2	植物	plant
+A2	树枝	branch
+A2	叶子	leaf
+A2	花草	flowers and plants
+A2	玫瑰	rose
+A2	玫瑰花	rose
+A2	种子	seed
+A2	大自然	nature
+A2	金鱼	goldfish
+A2	海豚	dolphin
+A2	鲸鱼	whale
+A2	鲨鱼	shark
+A2	乌龟	turtle
+A2	企鹅	penguin
+A2	斑马	zebra
+A2	长颈鹿	giraffe
+A2	北极熊	polar bear
+A2	河马	hippo
+A2	狐狸	fox
+A2	松鼠	squirrel
+A2	老鼠	mouse
+A2	猫咪	cat
+A2	狗狗	dog
+A2	小鸡	chick
+A2	母鸡	hen
+A2	公鸡	rooster
+A2	奶牛	cow
+A2	绵羊	sheep
+A2	山羊	goat
+A2	青蛙	frog
+A2	昆虫	insect
+A2	蝴蝶	butterfly
+A2	蜜蜂	bee
+A2	蚂蚁	ant
+A2	苍蝇	fly
+A2	蚊子	mosquito
+A2	蜘蛛	spider
+A2	银色	silver
+A2	金色	golden
+A2	深蓝色	dark blue
+A2	浅蓝色	light blue
+A2	天蓝色	sky blue
+A2	浅色	light color
+A2	多彩	colorful
+A2	五颜六色	colorful
+A2	脖子	neck
+A2	喉咙	throat
+A2	嘴唇	lips
+A2	舌头	tongue
+A2	肩膀	shoulder
+A2	手臂	arm
+A2	膝盖	knee
+A2	皮肤	skin
+A2	心脏	heart
+A2	大脑	brain
+A2	身高	height
+A2	体重	weight
+A2	头痛	headache
+A2	咳嗽	cough
+A2	发烧	have a fever
+A2	牙痛	toothache
+A2	看病	see a doctor
+A2	休息	rest
+A2	睡眠	sleep
+A2	兴趣	interest
+A2	节目	show
+A2	演唱会	concert
+A2	音乐会	concert
+A2	电视剧	TV series
+A2	卡通	cartoon
+A2	动画片	cartoon
+A2	小说	novel
+A2	漫画	comics
+A2	杂志	magazine
+A2	舞蹈	dance
+A2	乐队	band
+A2	小提琴	violin
+A2	乐器	musical instrument
+A2	流行音乐	pop music
+A2	古典音乐	classical music
+A2	摇滚乐	rock music
+A2	生日派对	birthday party
+A2	生日蛋糕	birthday cake
+A2	春节	Spring Festival
+A2	元旦	New Year's Day
+A2	中秋节	Mid-Autumn Festival
+A2	暑假	summer vacation
+A2	寒假	winter vacation
+A2	体育运动	sports
+A2	羽毛球	badminton
+A2	乒乓球	table tennis
+A2	排球	volleyball
+A2	棒球	baseball
+A2	球员	player
+A2	球迷	fan
+A2	教练	coach
+A2	冠军	champion
+A2	运动会	sports meet
+A2	慢跑	jogging
+A2	跑道	running track
+A2	滑雪	skiing
+A2	滑冰	ice skating
+A2	钓鱼	fishing
+A2	骑自行车	ride a bike
+A2	爬山	climb a mountain
+A2	露营	camping
+A2	帐篷	tent
+A2	幸福	happiness
+A2	美好	wonderful
+A2	有意思	interesting
+A2	满意	satisfied
+A2	感谢	thank
+A2	担心	worry
+A2	紧张	nervous
+A2	兴奋	excited
+A2	惊讶	surprised
+A2	吃惊	surprised
+A2	惊喜	surprise
+A2	微笑	smile
+A2	笑容	smile
+A2	心情	mood
+A2	诚实	honest
+A2	亲切	kind
+A2	聪明	smart
+A2	勇敢	brave
+A2	幸运	lucky
+A2	善良	kind
+A2	幽默	funny
+A2	有用	useful
+A2	舒服	comfortable
+A2	舒适	comfortable
+A2	安全	safe
+A2	流行	popular
+A2	整洁	tidy
+A2	普通	ordinary
+A2	特殊	special
+A2	相同	the same
+A2	不同	different
+A2	完美	perfect
+A2	精彩	wonderful
+A2	刷牙	brush teeth
+A2	洗澡	take a shower
+A2	洗手	wash hands
+A2	洗碗	wash dishes
+A2	洗衣服	do the laundry
+A2	打扫	clean
+A2	打扫房间	clean the room
+A2	休假	take time off
+A2	搬家	move house
+A2	下班	finish work
+A2	散散步	take a walk
+A2	出生	be born
+A2	长大	grow up
+A2	结婚	get married
+A2	邀请	invite
+A2	庆祝	celebrate
+A2	享受	enjoy
+A2	照顾	take care of
+A2	拥抱	hug
+A2	亲吻	kiss
+A2	大笑	laugh
+A2	哭泣	cry
+A2	交朋友	make friends
+B1	清晨	early morning
+B1	傍晚	early evening
+B1	深夜	late at night
+B1	黎明	dawn
+B1	正午	midday
+B1	岁月	years
+B1	童年	childhood
+B1	白昼	daylight
+B1	日历	calendar
+B1	工作日	weekday
+B1	平日	ordinary days
+B1	季度	quarter
+B1	世纪	century
+B1	年龄	age
+B1	日程	schedule
+B1	短暂	brief
+B1	一瞬间	an instant
+B1	暂时	temporarily
+B1	陌生人	stranger
+B1	伙伴	companion
+B1	伴侣	partner
+B1	夫妇	couple
+B1	双胞胎	twins
+B1	家长	parent
+B1	室友	roommate
+B1	友谊	friendship
+B1	爱情	love
+B1	友情	friendship
+B1	婚姻	marriage
+B1	婚礼	wedding
+B1	新郎	groom
+B1	新娘	bride
+B1	蜜月	honeymoon
+B1	约会	date
+B1	亲友	family and friends
+B1	队友	teammate
+B1	观众	audience
+B1	摄影师	photographer
+B1	理发师	hairdresser
+B1	建筑师	architect
+B1	顾客	customer
+B1	旅客	traveler
+B1	行人	pedestrian
+B1	志愿者	volunteer
+B1	邻里	neighborhood
+B1	郊区	suburbs
+B1	社区	community
+B1	街区	neighborhood
+B1	小区	residential complex
+B1	路线	route
+B1	方向	direction
+B1	建筑物	building
+B1	摩天大楼	skyscraper
+B1	人行道	sidewalk
+B1	高速公路	highway
+B1	隧道	tunnel
+B1	小巷	alley
+B1	十字路口	crossroads
+B1	码头	dock
+B1	港口	port
+B1	寺庙	temple
+B1	宫殿	palace
+B1	雕像	statue
+B1	纪念碑	monument
+B1	大厅	hall
+B1	走廊	hallway
+B1	别墅	villa
+B1	餐馆	restaurant
+B1	快餐店	fast food restaurant
+B1	书房	study
+B1	书架	bookshelf
+B1	住所	home
+B1	喷泉	fountain
+B1	露台	terrace
+B1	旅游景点	tourist attraction
+B1	旅店	inn
+B1	观光	sightseeing
+B1	风景	scenery
+B1	景色	scenery
+B1	景区	scenic area
+B1	纪念品	souvenir
+B1	预订	book
+B1	出差	go on a business trip
+B1	登机牌	boarding pass
+B1	登机口	boarding gate
+B1	降落	land
+B1	海关	customs
+B1	通勤	commute
+B1	堵车	traffic jam
+B1	交通工具	means of transport
+B1	交通规则	traffic rules
+B1	交通事故	traffic accident
+B1	安全带	seat belt
+B1	飞行员	pilot
+B1	帆船	sailboat
+B1	车厢	train car
+B1	铁路	railway
+B1	公交站	bus stop
+B1	家务	housework
+B1	吸尘器	vacuum cleaner
+B1	插座	power outlet
+B1	遥控器	remote control
+B1	充电器	charger
+B1	耳机	headphones
+B1	工具	tool
+B1	锤子	hammer
+B1	梯子	ladder
+B1	水龙头	faucet
+B1	水槽	sink
+B1	碗筷	bowls and chopsticks
+B1	餐具	tableware
+B1	砧板	cutting board
+B1	纽扣	button
+B1	拉链	zipper
+B1	腰带	belt
+B1	皮鞋	leather shoes
+B1	头盔	helmet
+B1	皮革	leather
+B1	棉花	cotton
+B1	玻璃	glass
+B1	塑料	plastic
+B1	木头	wood
+B1	石头	stone
+B1	营养	nutrition
+B1	饮食	diet
+B1	食材	ingredients
+B1	食谱	recipe
+B1	口味	taste
+B1	味道	flavor
+B1	香味	aroma
+B1	香料	spices
+B1	谷物	grains
+B1	燕麦	oats
+B1	坚果	nuts
+B1	核桃	walnut
+B1	牛油果	avocado
+B1	柚子	pomelo
+B1	酱油	soy sauce
+B1	橄榄油	olive oil
+B1	黑胡椒	black pepper
+B1	肉类	meat
+B1	乳制品	dairy products
+B1	海藻	seaweed
+B1	素食者	vegetarian
+B1	甜食	sweets
+B1	餐桌	dining table
+B1	烧烤	barbecue
+B1	野餐	picnic
+B1	烘焙	baking
+B1	饥饿	hunger
+B1	饮品	beverage
+B1	气候	climate
+B1	自然界	the natural world
+B1	风暴	storm
+B1	台风	typhoon
+B1	大风	strong wind
+B1	狂风	gale
+B1	海风	sea breeze
+B1	雨水	rainwater
+B1	暴雪	blizzard
+B1	雨季	rainy season
+B1	雾气	mist
+B1	高温	high temperature
+B1	寒冬	cold winter
+B1	落日	setting sun
+B1	夕阳	setting sun
+B1	星空	starry sky
+B1	海岸	coast
+B1	海浪	waves
+B1	海面	sea surface
+B1	海底	seabed
+B1	海水	seawater
+B1	溪流	stream
+B1	小溪	stream
+B1	瀑布	waterfall
+B1	雪山	snowy mountain
+B1	山脉	mountain range
+B1	丛林	jungle
+B1	热带雨林	tropical rainforest
+B1	树干	tree trunk
+B1	果树	fruit tree
+B1	竹子	bamboo
+B1	松树	pine tree
+B1	樱花	cherry blossoms
+B1	向日葵	sunflower
+B1	荷花	lotus blossom
+B1	草坪	lawn
+B1	贝壳	seashell
+B1	海鸥	seagull
+B1	鹦鹉	parrot
+B1	鸽子	pigeon
+B1	猫头鹰	owl
+B1	袋鼠	kangaroo
+B1	骆驼	camel
+B1	野生动物	wildlife
+B1	鳄鱼	crocodile
+B1	透明	transparent
+B1	鲜艳	vivid
+B1	形状	shape
+B1	圆形	circle
+B1	正方形	square
+B1	三角形	triangle
+B1	黑白	black and white
+B1	额头	forehead
+B1	脸颊	cheek
+B1	眉毛	eyebrows
+B1	下巴	chin
+B1	眼泪	tears
+B1	嗓子	throat
+B1	手掌	palm
+B1	手腕	wrist
+B1	脚步	footsteps
+B1	脚趾	toe
+B1	肌肉	muscle
+B1	骨头	bone
+B1	血液	blood
+B1	疼痛	pain
+B1	伤口	wound
+B1	体温	body temperature
+B1	呼吸	breathe
+B1	休闲	leisure
+B1	户外活动	outdoor activities
+B1	烟花	fireworks
+B1	表演	performance
+B1	舞台	stage
+B1	歌词	lyrics
+B1	旋律	melody
+B1	节奏	rhythm
+B1	爵士乐	jazz
+B1	音乐节	music festival
+B1	画展	art exhibition
+B1	绘画	painting
+B1	主角	main character
+B1	情节	plot
+B1	结局	ending
+B1	纪录片	documentary
+B1	编剧	screenwriter
+B1	导演	director
+B1	演员	actor
+B1	健身	fitness
+B1	锻炼	exercise
+B1	健身房	gym
+B1	瑜伽	yoga
+B1	骑行	cycling
+B1	马拉松	marathon
+B1	冲浪	surfing
+B1	攀岩	rock climbing
+B1	高尔夫球	golf
+B1	滑板	skateboard
+B1	赛季	season
+B1	决赛	final
+B1	裁判	referee
+B1	赛事	sporting event
+B1	球场	sports field
+B1	奖牌	medal
+B1	金牌	gold medal
+B1	奖杯	trophy
+B1	情绪	emotion
+B1	感情	feelings
+B1	情感	emotion
+B1	热爱	love
+B1	期待	look forward to
+B1	失望	disappointed
+B1	悲伤	sadness
+B1	愤怒	anger
+B1	恐惧	fear
+B1	乐趣	fun
+B1	欢笑	laughter
+B1	笑声	laughter
+B1	孤独	lonely
+B1	好奇	curious
+B1	自信	confident
+B1	羞愧	ashamed
+B1	害羞	shy
+B1	尴尬	awkward
+B1	放松	relax
+B1	压力	pressure
+B1	耐心	patience
+B1	勇气	courage
+B1	幸运的是	fortunately
+B1	魅力	charm
+B1	性格	personality
+B1	活泼	lively
+B1	温柔	gentle
+B1	严肃	serious
+B1	热闹	lively
+B1	吵闹	noisy
+B1	轻轻地	gently
+B1	慢慢地	slowly
+B1	突然	suddenly
+B1	珍贵	precious
+B1	舒适感	comfort
+B1	美妙	wonderful
+B1	熬夜	stay up late
+B1	失眠	insomnia
+B1	做梦	dream
+B1	午睡	take a nap
+B1	整理房间	tidy the room
+B1	唱片	record
+B1	遛狗	walk the dog
+B1	养宠物	keep a pet
+B1	道歉	apologize
+B1	原谅	forgive
+B1	争吵	argue
+B1	争论	debate
+B1	吵架	argue
+B1	离婚	divorce
+B1	订婚	get engaged
+B1	退休	retire
+B2	黄昏	dusk
+B2	凌晨	the early hours
+B2	片刻	a moment
+B2	青春	youth
+B2	往事	memories
+B2	如今	nowadays
+B2	频繁	frequent
+B2	周年纪念日	anniversary
+B2	时差	time difference
+B2	熟人	acquaintance
+B2	兄弟姐妹	siblings
+B2	婴幼儿	infants and toddlers
+B2	后代	descendants
+B2	祖先	ancestors
+B2	养育	raise
+B2	侄子	nephew
+B2	侄女	niece
+B2	未婚夫	fiance
+B2	未婚妻	fiancee
+B2	都市	metropolis
+B2	故乡	hometown
+B2	古镇	ancient town
+B2	地标	landmark
+B2	公共场所	public place
+B2	公共空间	public space
+B2	栅栏	fence
+B2	庭院	courtyard
+B2	斑马线	crosswalk
+B2	天际线	skyline
+B2	乘务员	crew member
+B2	渡轮	ferry
+B2	公共交通	public transport
+B2	远足	hike
+B2	徒步旅行	hiking
+B2	背包客	backpacker
+B2	度假村	resort
+B2	航站楼	terminal
+B2	行程	itinerary
+B2	灯泡	light bulb
+B2	家用电器	household appliances
+B2	厨具	kitchenware
+B2	陶瓷	ceramics
+B2	靠垫	cushion
+B2	抹布	cleaning cloth
+B2	床垫	mattress
+B2	垃圾袋	trash bag
+B2	烹饪	cooking
+B2	糕点	pastries
+B2	全麦	whole wheat
+B2	调味料	seasoning
+B2	配菜	side dish
+B2	开胃菜	appetizer
+B2	主食	staple food
+B2	麦片	cereal
+B2	薄荷	mint
+B2	生姜	ginger
+B2	肉桂	cinnamon
+B2	芦笋	asparagus
+B2	海带	kelp
+B2	鲑鱼	salmon
+B2	龙虾	lobster
+B2	餐饮业	food service industry
+B2	微风	breeze
+B2	飓风	hurricane
+B2	龙卷风	tornado
+B2	冰雹	hail
+B2	阵雨	rain shower
+B2	细雨	drizzle
+B2	浓雾	thick fog
+B2	露水	dew
+B2	水滴	water droplet
+B2	潮汐	tides
+B2	海湾	bay
+B2	珊瑚礁	coral reef
+B2	卵石	pebble
+B2	海岸线	coastline
+B2	悬崖	cliff
+B2	峡谷	canyon
+B2	洞穴	cave
+B2	山丘	hill
+B2	高原	plateau
+B2	沼泽	swamp
+B2	冰川	glacier
+B2	绿洲	oasis
+B2	花瓣	petal
+B2	花蕾	bud
+B2	柳树	willow
+B2	枫叶	maple leaf
+B2	野花	wildflower
+B2	苔藓	moss
+B2	蜻蜓	dragonfly
+B2	萤火虫	firefly
+B2	乌鸦	crow
+B2	麻雀	sparrow
+B2	天鹅	swan
+B2	猎豹	cheetah
+B2	蜗牛	snail
+B2	睫毛	eyelashes
+B2	瞳孔	pupil
+B2	皱纹	wrinkle
+B2	指甲	fingernail
+B2	拇指	thumb
+B2	脚踝	ankle
+B2	胸膛	chest
+B2	脊椎	spine
+B2	心跳	heartbeat
+B2	脉搏	pulse
+B2	管弦乐队	orchestra
+B2	合唱团	choir
+B2	交响曲	symphony
+B2	音符	musical note
+B2	和弦	chord
+B2	音调	pitch
+B2	独奏	solo
+B2	散文	prose
+B2	剧本	script
+B2	字幕	subtitles
+B2	情人节	Valentine's Day
+B2	园艺	gardening
+B2	手工艺	handicrafts
+B2	竞赛	competition
+B2	锦标赛	championship
+B2	耐力	endurance
+B2	焦虑	anxiety
+B2	孤独感	loneliness
+B2	愉悦	pleasure
+B2	喜悦	joy
+B2	脾气	temper
+B2	失落感	a sense of loss
+B2	嫉妒	jealousy
+B2	同情	sympathy
+B2	积极乐观	positive and optimistic
+B2	宽容	tolerant
+B2	慷慨	generous
+B2	体贴	considerate
+B2	谦虚	modest
+B2	固执	stubborn
+B2	懒惰	lazy
+B2	自私	selfish
+B2	疲惫	exhausted
+B2	担忧	concern
+B2	遗憾	regret
+B2	渴望	long for
+B2	团聚	reunite
+B2	陪伴	companionship
+B2	怀念	miss
+B2	叹气	sigh
+B2	和好	make up
+C1	晨曦	first light
+C1	暮色	twilight
+C1	转瞬即逝	fleeting
+C1	挚友	close friend
+C1	知己	confidant
+C1	同龄人	peers
+C1	郊外	outskirts
+C1	大都市	metropolis
+C1	民宿	homestay
+C1	中途停留	stopover
+C1	长途跋涉	trek
+C1	储藏室	pantry
+C1	餐巾	napkin
+C1	百叶窗	blinds
+C1	美食家	gourmet
+C1	招牌菜	signature dish
+C1	佳肴	delicacy
+C1	素食主义	vegetarianism
+C1	林间空地	forest clearing
+C1	暴风雪	snowstorm
+C1	毛毛雨	drizzle
+C1	霜冻	frost
+C1	晚霞	sunset glow
+C1	余晖	afterglow
+C1	山麓	foothills
+C1	红树林	mangrove forest
+C1	沙丘	sand dune
+C1	水母	jellyfish
+C1	排练	rehearsal
+C1	音色	tone color
+C1	节拍	beat
+C1	肖像画	portrait
+C1	山水画	landscape painting
+C1	油画	oil painting
+C1	沮丧	frustrated
+C1	沉默	silence
+C1	安宁	tranquility
+C1	平静	calm
+C1	宁静	peaceful
+C1	绝望	despair
+C1	羡慕	envy
+C1	归属感	a sense of belonging
+C1	怀旧	nostalgia
+C1	忐忑不安	uneasy
+C1	直觉	intuition
+C2	漩涡	whirlpool
+C2	郁郁葱葱	lush and green
+C2	波光粼粼	shimmering
+C2	即兴演奏	improvisation
+C2	交响乐团	symphony orchestra
+C2	管弦乐	orchestral music
+C2	欣喜若狂	ecstatic
+C2	心满意足	content
+C2	惊慌失措	panic-stricken
+C2	不知所措	at a loss
+C2	疲惫不堪	utterly exhausted
+C2	精疲力竭	exhausted
+C2	如释重负	relieved

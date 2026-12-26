@@ -1,0 +1,24 @@
+{
+  "name": "lingoleaf-chrome",
+  "private": true,
+  "description": "语芽 · 在中文网页里渐进学习英语",
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "npm run check && node scripts/build.mjs",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "e2e": "node tests/browser.mjs",
+    "test:reader": "node tests/reader.mjs",
+    "test:ui": "node tests/ui.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.24",
+    "axe-core": "^4.11.1",
+    "esbuild": "0.28.2",
+    "opencc-js": "1.0.5",
+    "playwright": "1.64.1",
+    "sharp": "0.35.5",
+    "typescript": "5.9.3"
+  }
+}

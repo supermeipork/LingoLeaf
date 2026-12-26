@@ -1,0 +1,103 @@
+body{
+  background:radial-gradient(ellipse at 90% 10%,#eef4e7,transparent 48%),#f7f7f1;
+  min-height:100vh;
+}
+header{background:#fffefaeb;border-bottom:1px solid #183d331a}
+.bar,main{width:min(1156px,93%);margin:auto}
+.bar,nav,nav a,nav button,.settings-head,.article-top,.article-top>*,.end,.back{
+  display:flex;align-items:center;gap:8px;
+}
+.bar,.settings-head{justify-content:space-between}
+.bar{height:76px}
+.bar .logo{font-size:22px;gap:10px}
+.bar .logo span{font-size:24px;letter-spacing:-.7px}
+.bar .logo img{width:38px;height:38px}
+nav a,nav button,#compare,.close{padding:8px 13px;border-radius:12px;font-weight:550}
+nav button{border:1px solid #d6e2d7}
+nav a:hover,nav button:hover,#compare:hover,.close:hover,.back:hover{color:var(--green);background:#e5f2e4}
+.layout{
+  display:grid;grid-template-columns:minmax(0,1fr) 372px;align-items:start;
+  gap:30px;padding:34px 0 70px;
+}
+article,.settings,dialog{
+  background:var(--paper);border:1px solid #16332b1f;border-radius:24px;
+  box-shadow:0 5px 19px -12px #183d3321,0 1px 2px #183d3303;
+}
+article{padding:32px clamp(28px,3.4vw,50px) 30px}
+.article-top{gap:19px;font-size:13px;font-weight:500;letter-spacing:.25px}
+.tag{font-weight:650;color:var(--green)}
+.length{color:var(--muted);gap:6px}
+.length svg,#compare svg{width:16px}
+#compare{margin-left:auto;border:1px solid #d5e3d7;gap:6px;color:var(--green);padding:7px 12px}
+#compare:disabled{color:var(--muted);cursor:default}
+h1{
+  font:700 clamp(30px,3vw,39px)/1.36 "Songti SC","Noto Serif CJK SC","SimSun",serif;
+  margin:12px 0 23px;color:#123b31;letter-spacing:1px;
+}
+.cover{width:100%;display:block;height:auto;border-radius:15px;margin-bottom:25px}
+#prose{
+  color:#2f3a33;font:18px/2.03 Georgia,"Times New Roman","PingFang SC","Microsoft YaHei",sans-serif;
+  letter-spacing:.35px;overflow-wrap:anywhere;scroll-margin-top:25px;
+}
+#prose p+p{margin-top:15px}
+#prose p:nth-of-type(4){
+  margin:20px 0;padding:6px 20px;border-left:3px solid #8db49a;
+  color:var(--pine);font-family:Georgia,"Songti SC","SimSun",serif;background:linear-gradient(90deg,#ebf4e8,transparent);
+}
+.end{justify-content:center;gap:14px;color:#65927c;margin-top:28px}
+.end::after,.end::before{content:"";width:40px;height:1px;background:#c3d8c8}
+aside{position:sticky;top:24px;scroll-margin-top:18px}
+.settings{padding:25px}
+.settings-head{border-bottom:1px solid var(--line);padding-bottom:19px}
+.settings-head h2{font-size:19px;margin:0}
+#controls h2{margin-top:23px;margin-bottom:12px}
+.levels button{height:58px}
+.legend{margin-bottom:20px}
+.grow{padding:17px 0}
+.help{font-size:13px;line-height:1.8;color:var(--muted);padding-top:14px;border-top:1px solid var(--line)}
+.instructions{
+  padding:21px 23px;margin-top:18px;border-radius:21px;
+  background:url(bird.svg) right -11px bottom / 46% auto no-repeat,linear-gradient(115deg,#e0f0dd,#f2f3d4);
+}
+.instructions h2{margin:11px 0 5px;font-size:16px}
+.instructions p{color:#3c5e4c;font-size:12px;line-height:1.8}
+.instructions #count{color:var(--green);font-size:13px;font-weight:600}
+.mobile-settings,.back{display:none}
+dialog{padding:0;max-width:min(92vw,450px);color:var(--ink)}
+dialog::backdrop{background:#122c2559;backdrop-filter:blur(3px)}
+dialog form{padding:30px}
+.close{position:absolute;right:18px;top:18px;padding:9px}
+dialog h2{font-size:22px;margin:0 0 25px}
+ol{padding-left:22px;margin:0 0 22px}
+li{margin:0 0 17px;padding-left:5px}
+li::marker{color:var(--green);font-weight:bold}
+li p{color:var(--muted);margin:5px 0;line-height:1.75}
+.done{background:var(--green);color:white;padding:11px;border-radius:12px;width:100%}
+.done:hover{background:var(--pine)}
+@media(max-height:620px){aside{position:static}}
+@media(max-width:1040px){
+  .layout{grid-template-columns:minmax(0,1fr) 328px;gap:18px;padding-top:22px}
+  article,.settings{padding:20px}
+  .instructions{padding:18px;background-size:42% auto,auto}
+  #prose{font-size:17px}
+}
+@media(max-width:810px){
+  .layout{display:flex;flex-direction:column;align-items:stretch}
+  .mobile-settings,.back{display:flex}
+  .back{padding:14px;width:max-content;margin:10px auto}
+  aside{position:static}
+  .bar{height:64px}.bar .logo{font-size:18px}.bar .logo img{width:30px;height:30px}
+  .bar .logo span{display:none}nav,nav a,nav button{gap:5px}nav a,nav button{padding:8px;font-size:13px}
+  h1{font-size:29px}#prose{font-size:17px}
+  .instructions{background-size:auto 100%,auto}
+}
+@media(max-width:480px){
+  article,.settings{padding:18px;border-radius:18px}
+  .article-top{gap:10px;font-size:12px}
+  .length{gap:3px}#compare{padding:6px 8px}
+  h1{font-size:26px;margin-bottom:16px}
+  .cover{aspect-ratio:2.25;object-fit:cover;margin-bottom:18px}
+  .instructions{background-size:41% auto,auto}
+  .levels{gap:4px}.levels button{height:50px}.levels span{font-size:11px}
+}
+@media(max-width:360px){.length{display:none}.levels{gap:3px}}

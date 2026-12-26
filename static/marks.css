@@ -1,0 +1,8 @@
+::highlight(lingoleaf-word) {
+  background-color: rgba(41, 185, 128, .14);
+  text-decoration: underline dotted #199768;
+}
+::highlight(lingoleaf-hover) {
+  background-color: rgba(41, 185, 128, .33);
+  text-decoration: underline solid #199768;
+}

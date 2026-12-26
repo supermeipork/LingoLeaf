@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="logo.svg">
+  <title>海边小镇的早晨 · 语芽试读</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="marks.css">
+  <script defer src="read.js"></script>
+</head>
+<body>
+  <header><div class="bar">
+    <div class="logo"><img src="logo.svg" alt="">语芽 <span>LingoLeaf</span></div>
+    <nav>
+      <a class="mobile-settings" href="#settings"><span data-icon="sliders"></span>设置</a>
+      <button type="button" id="guide" aria-haspopup="dialog"><span data-icon="help"></span>使用指南</button>
+    </nav>
+  </div></header>
+  <main class="layout">
+    <article>
+      <div class="article-top">
+        <span class="tag"><span data-icon="book"></span>试读手记</span>
+        <span class="length"><span data-icon="clock"></span>1 分钟</span>
+        <button id="compare"><span data-icon="swap"></span><span id="compare-label">查看原文</span></button>
+      </div>
+      <h1>海边小镇的早晨</h1>
+      <img class="cover" width="2172" height="724" src="harbor.webp" alt="海边书店的窗外，晨光落在帆船和灯塔之间，一只小鸟停在书本上">
+      <section id="prose" aria-label="试读正文">
+        <p>周末的早晨，我喜欢沿着海边散步。小镇还没醒，一只海鸥跟着渔船，慢慢飞向远处的灯塔。</p>
+        <p>朋友在港口开了一家书店。天气好的时候，她会把两把椅子搬到门口，一把留给自己，另一把留给第一位客人。</p>
+        <p>今天，我带着刚买的面包去找她。她递给我一杯咖啡，翻开一本旧的旅行日记。第一页画着蓝色的海岸线，底下有一行小字：</p>
+        <p>“在一个陌生的城市，找到一家喜欢的书店，就有了一个熟悉的地方。”</p>
+        <p>阳光慢慢爬上书架。我们聊起第一次旅行的故事，直到有人在门口问：“请问，那把椅子有人坐吗？”</p>
+      </section>
+      <div class="end" aria-hidden="true"><span data-icon="sprout"></span></div>
+    </article>
+    <aside id="settings" aria-label="阅读偏好">
+      <div class="settings">
+        <div class="settings-head"><h2>阅读设置</h2><label class="toggle"><span id="enabled-label">已开启</span><input id="enabled" aria-label="启用语芽" type="checkbox" role="switch"></label></div>
+        <section id="controls"></section>
+        <p class="help">设置会同步到其他网页。比例只计算符合当前等级的词。</p>
+      </div>
+      <div class="instructions">
+        <p id="count" aria-live="polite"></p>
+        <h2>点击英文看原文</h2>
+        <p>再点一次或按 Esc 关闭词卡</p>
+      </div>
+      <a class="back" href="#prose">返回试读正文 <span data-icon="arrow"></span></a>
+    </aside>
+  </main>
+  <dialog id="instructions" aria-labelledby="guide-title">
+    <form method="dialog">
+      <button class="close" aria-label="关闭指南"><span data-icon="close"></span></button>
+      <h2 id="guide-title">开始沉浸阅读</h2>
+      <ol>
+        <li><b>先选英语水平</b><p>从 A1 到 C2 选一档，拖动滑块调整英文多少。想循序渐进，可以开启每周增加英文。</p></li>
+        <li><b>点击标记的英文</b><p>查看原来的中文，点喇叭听本地英语发音。再点一次、点空白处或按 Esc 收起词卡。</p></li>
+        <li><b>在喜欢的网站上阅读</b><p>打开中文网页，安装前已打开的页面请刷新。在 Chrome 工具栏固定语芽，就能随时暂停或关闭某个网站的替换。</p></li>
+      </ol>
+      <button class="done">回到试读</button>
+    </form>
+  </dialog>
+</body>
+</html>

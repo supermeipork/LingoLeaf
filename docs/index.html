@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffdf6">
+  <title>语芽 LingoLeaf · 读中文，顺便学英语</title>
+  <meta name="description" content="适合中文读者的免费 Chrome 扩展。按 A1 到 C2 英语水平逐步替换网页中的中文词语，点击看原文、听发音。在线试读，离线使用。">
+  <meta property="og:title" content="语芽 LingoLeaf · 读中文，顺便学英语">
+  <meta property="og:description" content="把熟悉的中文网页变成英语读物。选一档，点一个英文试试。">
+  <meta property="og:image" content="https://supermeipork.github.io/LingoLeaf/share.jpg">
+  <meta property="og:url" content="https://supermeipork.github.io/LingoLeaf/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="preview.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./"><img src="logo.svg" alt="">语芽 <span>LingoLeaf</span></a>
+    <nav aria-label="主要导航">
+      <a href="#try">在线试读</a>
+      <a href="#install">安装指南</a>
+      <a class="git" href="https://github.com/supermeipork/LingoLeaf">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section id="hero" class="wrap">
+      <h1>读中文，顺便学 <em lang="en">English</em></h1>
+      <p>语芽按你的水平，把中文网页里的部分词语换成英文。<br class="compact">点一下，就能看原文、听发音。</p>
+      <div class="ctas">
+        <a class="primary" href="https://github.com/supermeipork/LingoLeaf/releases/latest/download/lingoleaf-chrome.zip"><span data-icon="download"></span>下载 Chrome 扩展</a>
+        <a href="#try">先试读一下 <span data-icon="arrow"></span></a>
+      </div>
+      <img class="scene" src="harbor.webp" alt="海边书店的桌上有两本书和一杯咖啡。海鸥飞向远处的灯塔。" width="2172" height="724">
+    </section>
+    <section class="wrap sample" id="try" aria-labelledby="sample-title">
+      <article>
+        <p class="kicker"><span data-icon="book"></span>在线试读</p>
+        <h2 id="sample-title">海边小镇的早晨</h2>
+        <div id="text">
+          <p>周末的早晨，我喜欢沿着海边散步。小镇还没醒，一只海鸥跟着渔船，慢慢飞向远处的灯塔。</p>
+          <p>朋友在港口开了一家书店。天气好的时候，她会把两把椅子搬到门口，一把留给自己，另一把留给第一位客人。</p>
+          <p>今天，我带着刚买的面包去找她。她递给我一杯咖啡，翻开一本旧的旅行日记。第一页画着蓝色的海岸线，底下有一行小字：</p>
+          <p>“在一个陌生的城市，找到一家喜欢的书店，就有了一个熟悉的地方。”</p>
+        </div>
+      </article>
+      <div class="options" role="group" aria-label="试读设置">
+        <h3>换个水平，看看变化</h3>
+        <div id="grades" role="group" aria-label="英语水平"></div>
+        <p class="density" aria-live="polite"></p>
+        <p id="tip">点击英文看原文，再点一次关闭。</p>
+        <button id="original"><span data-icon="swap"></span><span>对照中文原文</span></button>
+      </div>
+    </section>
+    <section id="install" class="wrap">
+      <div>
+        <p class="kicker"><span data-icon="sprout"></span>安装指南</p>
+        <h2>从下一个网页开始</h2>
+        <p>免费使用，无需账号。词语匹配在浏览器内完成，扩展不会上传网页正文。</p>
+        <a class="release" href="https://github.com/supermeipork/LingoLeaf/releases/latest">查看最新版本 <span aria-hidden="true">↗</span></a>
+      </div>
+      <ol>
+        <li><p><a href="https://github.com/supermeipork/LingoLeaf/releases/latest/download/lingoleaf-chrome.zip">下载安装包</a>，解压到一个长期保留的文件夹。</p></li>
+        <li><p>在电脑的 Chrome 地址栏打开 <code>chrome://extensions/</code>，开启「开发者模式」。</p></li>
+        <li><p>点击「加载已解压的扩展程序」，选择含有 <code>manifest.json</code> 的文件夹。刷新已打开的中文网页。</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer class="wrap"><b>语芽 LingoLeaf</b><a href="https://github.com/supermeipork/LingoLeaf/blob/main/PRIVACY.md">隐私说明</a><a href="https://github.com/supermeipork/LingoLeaf/issues">反馈问题 ↗</a></footer>
+</body>
+</html>
